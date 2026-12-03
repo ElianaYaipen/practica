@@ -6,7 +6,7 @@
 </head>
 <body>
     <h1>Mi portafolio personal</h1>
-    <p>Curso: Aplicaciones en la Nube</p>
+    <p>Curso: Aplicaciones en la Nubeeeeeee</p>
 
     <?php
         echo "Hola desde Vercel con PHP";
